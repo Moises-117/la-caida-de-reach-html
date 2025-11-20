@@ -1,0 +1,76 @@
+body {
+  background-color: #0a0a0f;
+  color: #e0ffe0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  background-color: #0d1b0f;
+  box-shadow: 0 0 10px #00ff66;
+}
+
+.navbar-brand, .nav-link {
+  color: #00ff88 !important;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+.jumbotron {
+  background: linear-gradient(145deg, #001a0a, #002e12);
+  color: #00ff88;
+  box-shadow: 0 0 15px #00ff66;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #00ff66;
+  border-radius: 50%;
+}
+
+.card {
+  background-color: #101820;
+  border: 1px solid #00ff88;
+  box-shadow: 0 0 10px #00ff66;
+  color: #d4ffd4;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px #00ffaa;
+}
+
+.card-title {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #000;
+  color: #00ff88;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  box-shadow: 0 0 10px #00ff66;
+}
+
+.glow-text {
+  text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff66;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
